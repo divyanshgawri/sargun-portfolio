@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sargun Kaur — Genetics Portfolio</title>
+  <meta name="description" content="Elegant, scroll‑story portfolio for a Human Genetics undergraduate with molecular diagnostics experience." />
+  <meta name="theme-color" content="#7A5AF8" />
+  <meta property="og:title" content="Sargun Kaur — Genetics Portfolio" />
+  <meta property="og:description" content="PCR • qPCR • ELISA • BSL‑2/3 — precise work, human touch." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/og-preview.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <!-- Background -->
+  <div class="bg" aria-hidden="true">
+    <div class="gradient"></div>
+    <div class="noise"></div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="nav-wrap">
+    <nav class="nav container" aria-label="Primary">
+      <a href="#home" class="brand" aria-label="Go to top">Sargun</a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="nav-links">
+        <span class="sr-only">Toggle menu</span>
+        ☰
+      </button>
+      <div id="nav-links" class="links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#work">Work</a>
+        <a href="#journey">Journey</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#contact">Contact</a>
+        <a class="chip" href="assets/Sargun_Kaur_CV.pdf" target="_blank" rel="noopener">Download CV</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <main id="home" class="section container hero">
+    <div class="hero-grid">
+      <div class="reveal">
+        <h1>Human Genetics — with Heart</h1>
+        <p class="lead">I'm <strong>Sargun Kaur</strong>, a Human Genetics undergraduate specializing in molecular diagnostics. I love clear protocols, careful analysis, and work that makes a difference.</p>
+        <div class="badge-row">
+          <span class="badge">PCR</span>
+          <span class="badge">qPCR</span>
+          <span class="badge">ELISA</span>
+          <span class="badge">BSL‑2/3 Safety</span>
+          <span class="badge">Data Interpretation</span>
+        </div>
+        <div class="cta">
+          <a class="btn primary" href="#work">See Selected Work</a>
+          <a class="btn ghost" href="#contact">Get in Touch</a>
+          <a class="btn ghost" href="assets/Sargun_Kaur_CV.pdf" target="_blank" rel="noopener">Download CV</a>
+        </div>
+        <p class="cue">Scroll • About</p>
+      </div>
+      <div class="card reveal" aria-label="Animated DNA helix">
+        <svg class="helix" viewBox="0 0 600 320" role="img" aria-label="Animated DNA helix">
+          <defs>
+            <linearGradient id="dna" x1="0" x2="1">
+              <stop offset="0%" stop-color="hsl(var(--brand-1))"/>
+              <stop offset="100%" stop-color="hsl(var(--brand-2))"/>
+            </linearGradient>
+          </defs>
+          <g fill="none" stroke="url(#dna)" stroke-width="4" stroke-linecap="round" class="pulse">
+            <path class="dash" d="M20,40 C180,120 420,0 580,80"/>
+            <path class="dash" d="M20,120 C180,200 420,80 580,160"/>
+            <path class="dash" d="M20,200 C180,280 420,160 580,240"/>
+          </g>
+          <g fill="url(#dna)">
+            <circle cx="100" cy="40" r="6"/>
+            <circle cx="260" cy="20" r="5"/>
+            <circle cx="420" cy="60" r="6"/>
+            <circle cx="540" cy="40" r="5"/>
+          </g>
+        </svg>
+        <p class="lead quote-line">“Precision is kindness when lives are involved.”</p>
+      </div>
+    </div>
+  </main>
+
+  <!-- ABOUT + EDUCATION -->
+  <section id="about" class="section container">
+    <div class="grid two">
+      <article class="card reveal">
+        <h2>About Me</h2>
+        <p>I am a Human Genetics student with hands‑on experience in molecular diagnostics, including PCR, qPCR, and ELISA. I value accuracy, biosafety, and calm, careful communication in clinical contexts.</p>
+        <p>My goal is to deepen my skills in diagnostics and research—contributing to work that improves patient outcomes.</p>
+      </article>
+      <aside class="card reveal">
+        <h2>Education</h2>
+        <ul class="edu">
+          <li>
+            <strong>B.Sc. Human Genetics</strong><br/>
+            Guru Nanak Dev University, Amritsar<br/>
+            <em>Expected May 2026</em>
+          </li>
+          <li>
+            <strong>High School Diploma</strong><br/>
+            Government Girls’ School, Amritsar<br/>
+            <em>Apr 2022</em>
+          </li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section container">
+    <h2 class="reveal">Skills</h2>
+    <p class="lead reveal">A mix of precise lab technique and clear communication.</p>
+    <div class="grid two">
+      <article class="card reveal">
+        <h3>Laboratory Techniques</h3>
+        <div class="skills">
+          <div class="skill"><span>PCR</span><div class="bar"><span class="fill" data-progress="92"></span></div></div>
+          <div class="skill"><span>qPCR</span><div class="bar"><span class="fill" data-progress="88"></span></div></div>
+          <div class="skill"><span>ELISA</span><div class="bar"><span class="fill" data-progress="85"></span></div></div>
+          <div class="skill"><span>Sample Prep & Handling</span><div class="bar"><span class="fill" data-progress="90"></span></div></div>
+          <div class="skill"><span>BSL‑2/3 Protocols</span><div class="bar"><span class="fill" data-progress="86"></span></div></div>
+          <div class="skill"><span>Micropipettes / Centrifuge</span><div class="bar"><span class="fill" data-progress="92"></span></div></div>
+          <div class="skill"><span>Spectrophotometer</span><div class="bar"><span class="fill" data-progress="84"></span></div></div>
+        </div>
+      </article>
+      <article class="card reveal">
+        <h3>Data & Communication</h3>
+        <div class="skills">
+          <div class="skill"><span>Graph Interpretation</span><div class="bar"><span class="fill" data-progress="88"></span></div></div>
+          <div class="skill"><span>Diagnostic Reporting</span><div class="bar"><span class="fill" data-progress="86"></span></div></div>
+          <div class="skill"><span>Critical Thinking</span><div class="bar"><span class="fill" data-progress="90"></span></div></div>
+          <div class="skill"><span>Patient Interaction</span><div class="bar"><span class="fill" data-progress="82"></span></div></div>
+          <div class="skill"><span>Team Collaboration</span><div class="bar"><span class="fill" data-progress="88"></span></div></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- WORK -->
+  <section id="work" class="section container">
+    <h2 class="reveal">Selected Work</h2>
+    <p class="lead reveal">Highlights from internship experience and study projects.</p>
+    <div class="grid three">
+      <article class="shot reveal">
+        <div class="media" aria-hidden="true">✦</div>
+        <h3>RT‑qPCR Diagnostics</h3>
+        <p>Executed COVID‑19 and other viral detection assays with strict adherence to biosafety.</p>
+      </article>
+      <article class="shot reveal">
+        <div class="media" aria-hidden="true">✦</div>
+        <h3>Buffer Prep & QA</h3>
+        <p>Collaborated on buffer preparation; maintained accurate records and labeling.</p>
+      </article>
+      <article class="shot reveal">
+        <div class="media" aria-hidden="true">✦</div>
+        <h3>ELISA Antigen Testing</h3>
+        <p>Performed ELISA tests; analyzed output graphs and compiled reports.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ACHIEVEMENTS -->
+  <section id="achievements" class="section container">
+    <h2 class="reveal">Achievements & Training</h2>
+    <div class="grid two">
+      <ul class="card reveal check">
+        <li>VRDL Internship — Govt. Medical College, Amritsar <em>(Jun–Aug 2025)</em></li>
+        <li>Biosafety & Lab Safety <em>(BSL‑2/3 exposure)</em></li>
+        <li>Clinical documentation & patient interaction</li>
+      </ul>
+      <aside class="card reveal note">
+        <p><strong>Note:</strong> Add certificates or links here if available (e.g., internship letters, lab safety completions). Replace placeholders with real documents.</p>
+        <p><a class="btn ghost" href="assets/Sargun_Kaur_CV.pdf" target="_blank" rel="noopener">Download CV</a></p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- JOURNEY -->
+  <section id="journey" class="section container">
+    <h2 class="reveal">Journey</h2>
+    <div class="timeline">
+      <div class="mile reveal">
+        <span  aria-hidden="true"></span>
+        <h3>First Sparks</h3>
+        <time>2019</time>
+        <p>Fell in love with the logic of genetics and careful lab technique.</p>
+      </div>
+      <div class="mile reveal">
+        <span  aria-hidden="true"></span>
+        <h3>Craft, Daily</h3>
+        <time>2021</time>
+        <p>Practiced measurement discipline—pipetting, calibration, and record keeping.</p>
+      </div>
+      <div class="mile reveal">
+        <span  aria-hidden="true"></span>
+        <h3>VRDL Internship</h3>
+        <time>Jun–Aug 2025</time>
+        <p>Hands‑on diagnostics: RT‑qPCR, ELISA, and patient‑facing communication.</p>
+      </div>
+      <div class="mile reveal">
+        <span  aria-hidden="true"></span>
+        <h3>Now</h3>
+        <time>2025–26</time>
+        <p>Deepening skills and seeking opportunities to contribute to impactful research.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- NOTES -->
+  <section class="section container">
+    <h2 class="reveal">Kind Notes</h2>
+    <div class="grid three">
+      <blockquote class="quote reveal"><p>“Your care and precision make the work shine.”</p></blockquote>
+      <blockquote class="quote reveal"><p>“Calm, thorough, and collaborative—exactly what a lab needs.”</p></blockquote>
+      <blockquote class="quote reveal"><p>“You make complex results clear and human.”</p></blockquote>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section container">
+    <div class="grid two">
+      <div class="card contact reveal">
+        <h2>Contact</h2>
+        <p class="lead">I’d love to connect. Send a note and I’ll reply.</p>
+        <form method="post" action="#" aria-label="Contact form">
+          <div class="field">
+            <label for="name">Your name</label>
+            <input id="name" name="name" type="text" required />
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" inputmode="email" required />
+          </div>
+          <div class="field">
+            <label for="msg">Message</label>
+            <textarea id="msg" name="message" placeholder="Write something kind…" required></textarea>
+          </div>
+          <button class="btn primary" type="submit">Send Message</button>
+        </form>
+      </div>
+      <aside class="card reveal">
+        <h2>Elsewhere</h2>
+        <p><strong>LinkedIn</strong>: <a href="https://www.linkedin.com/in/sargun-kaur-290065318" target="_blank" rel="noopener">/in/sargun-kaur-290065318</a></p>
+        <p><strong>Location</strong>: Amritsar, India</p>
+        <p><strong>Email</strong>: <a href="mailto:sargun@example.com">kaursargun.1103@gmail.com</a> <!-- Replace with real email --></p>
+        <!-- <p class="lead" style="margin-top:14px">Tip: use a custom domain like <em>sargun‑genetics.art</em> and point it to this page.</p> -->
+      </aside>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> Sargun Kaur — Designed with care.</p>
+    </div>
+  </footer>
+
+  <!-- Surprise Love‑Letter Mode -->
+  <input type="checkbox" id="love-toggle" class="sr-only" aria-hidden="true" />
+  <label for="love-toggle" class="love-btn" aria-controls="love-overlay" aria-expanded="false">♥ Open Letter</label>
+  <div id="love-overlay" class="love-overlay" role="dialog" aria-modal="true" aria-labelledby="ll-title" aria-hidden="true">
+    <div class="love-sky" aria-hidden="true"></div>
+    <div class="stars" aria-hidden="true"></div>
+    <div class="letter">
+      <h3 id="ll-title">A Tiny Letter</h3>
+      <p>Thank you for being you—thoughtful, inspiring, and effortlessly kind. This space is a reflection of that grace. I hope it makes you smile. ♡</p>
+      <p class="close-hint">(Click ♥ again to close)</p>
+      <div class="hearts" aria-hidden="true"></div>
+    </div>
+  </div>
+
+  <!-- Accessibility helper -->
+  <span class="sr-only" id="section-end">End of page</span>
+</body>
+</html>
